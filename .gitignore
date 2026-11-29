@@ -1,3 +1,10 @@
+# Generated Silver Parquet data
+data/silver/
+
+# Spark and Hadoop generated files
+*.crc
+_SUCCESS
+
 # Generated AWS ingestion metadata
 ingestion/metadata/ingestion_manifest.json
 
