@@ -69,3 +69,5 @@ airflow/airflow.db/
 
 # Checkpoints
 checkpoints/
+# Generated Gold Parquet data
+data/gold/
