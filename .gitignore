@@ -71,3 +71,8 @@ airflow/airflow.db/
 checkpoints/
 # Generated Gold Parquet data
 data/gold/
+
+# Generated incremental batch data
+data/incremental/
+# Generated incremental batch data
+data/incremental/
