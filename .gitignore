@@ -1,3 +1,6 @@
+# Generated AWS ingestion metadata
+ingestion/metadata/ingestion_manifest.json
+
 # Generated ingestion data
 data/rejected/
 data/staging/
