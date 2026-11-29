@@ -1,0 +1,61 @@
+# Generated ingestion data
+data/rejected/
+data/staging/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Data files - download the Olist dataset separately
+data/raw/*.csv
+
+# Generated data and processing outputs
+data/processed/
+data/output/
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db/
+
+# Checkpoints
+checkpoints/

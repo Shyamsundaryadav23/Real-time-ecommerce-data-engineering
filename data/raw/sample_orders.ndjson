@@ -1,0 +1,4 @@
+{"order_id":"ORD101","customer_id":"C101","amount":350.50,"status":"delivered"}
+{"order_id":"ORD102","customer_id":"C102","amount":620.00,"status":"shipped"}
+{"order_id":"ORD103","customer_id":"C103","amount":175.25,"status":"processing"}
+{"order_id":"ORD104","customer_id":"C104","amount":900.00,"status":"delivered"}

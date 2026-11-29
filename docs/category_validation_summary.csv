@@ -1,0 +1,5 @@
+validation,count,status
+Total products,32951,INFO
+Matched categories,32328,PASS
+Missing categories,610,REVIEW
+Unmatched categories,13,REVIEW

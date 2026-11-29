@@ -1,0 +1,20 @@
+[
+  {
+    "order_id": "ORD001",
+    "customer_id": "C001",
+    "amount": 250.50,
+    "status": "delivered"
+  },
+  {
+    "order_id": "ORD002",
+    "customer_id": "C002",
+    "amount": 450.00,
+    "status": "shipped"
+  },
+  {
+    "order_id": "ORD003",
+    "customer_id": "C003",
+    "amount": 150.75,
+    "status": "processing"
+  }
+]
