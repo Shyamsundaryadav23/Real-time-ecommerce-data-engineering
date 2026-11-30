@@ -81,3 +81,12 @@ data/incremental/
 airflow/config/
 airflow/plugins/
 airflow/.env
+
+# Kafka streaming generated data and logs
+streaming/data/
+streaming/logs/
+
+# Python cache files
+__pycache__/
+**/__pycache__/
+*.py[cod]
