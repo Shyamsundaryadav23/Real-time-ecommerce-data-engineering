@@ -76,3 +76,8 @@ data/gold/
 data/incremental/
 # Generated incremental batch data
 data/incremental/
+
+# Airflow generated local files
+airflow/config/
+airflow/plugins/
+airflow/.env
